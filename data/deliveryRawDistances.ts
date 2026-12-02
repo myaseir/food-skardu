@@ -72,6 +72,7 @@ export const RESTAURANTS: string[] = [
   "MFC Skardu",
   "Al Jannat Bakers and Sweets Skardu",
   "Hassan Hussain Host",
+  "Saspolo Fried Chicken",
   "Pizza King Skardu",
   "Biryani Darbar",
   "K-RAMEN SKARDU",
@@ -306,6 +307,7 @@ export const HOTELS: string[] = [
   "Indus lodge skardu",
   "Stay inn hotel",
   "Eden Rock skardu",
+  "IFQ Skardu",
   "Concordia Motel Baltistan",
   "Harriot Skardu",
   "Hotel PeakNest",
@@ -451,6 +453,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.6, estimated_minutes: 3 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.6, estimated_minutes: 3 },
     "Hassan Hussain Host": { distance_km: 1.0, estimated_minutes: 4 },
+    "Saspolo Fried Chicken": { distance_km: 1.0, estimated_minutes: 4 },
     "Pizza King Skardu": { distance_km: 0.5, estimated_minutes: 2 },
     "K-RAMEN SKARDU": { distance_km: 0.5, estimated_minutes: 2 },
     "Biryani Darbar": { distance_km: 0.5, estimated_minutes: 2 },
@@ -469,6 +472,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 1.2, estimated_minutes: 5 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 1.2, estimated_minutes: 5 },
     "Hassan Hussain Host": { distance_km: 1.5, estimated_minutes: 6 },
+    "Saspolo Fried Chicken": { distance_km: 1.5, estimated_minutes: 6 },
     "K-RAMEN SKARDU": { distance_km: 1.3, estimated_minutes: 5 },
     "Biryani Darbar": { distance_km: 1.3, estimated_minutes: 5 },
     "Cafe Anime": { distance_km: 1.3, estimated_minutes: 5 },
@@ -485,6 +489,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.7, estimated_minutes: 3 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.7, estimated_minutes: 3 },
     "Hassan Hussain Host": { distance_km: 1.1, estimated_minutes: 4 },
+    "Saspolo Fried Chicken": { distance_km: 1.1, estimated_minutes: 4 },
     "Pizza King Skardu": { distance_km: 0.6, estimated_minutes: 2 },
     "K-RAMEN SKARDU": { distance_km: 0.6, estimated_minutes: 2 },
     "Biryani Darbar": { distance_km: 0.6, estimated_minutes: 2 },
@@ -500,6 +505,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 2.2, estimated_minutes: 8 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 2.2, estimated_minutes: 8 },
     "Hassan Hussain Host": { distance_km: 2.6, estimated_minutes: 10 },
+    "Saspolo Fried Chicken": { distance_km: 2.6, estimated_minutes: 10 },
     "Pizza King Skardu": { distance_km: 2.1, estimated_minutes: 8 },
     "K-RAMEN SKARDU": { distance_km: 2.1, estimated_minutes: 8 },
     "Biryani Darbar": { distance_km: 2.1, estimated_minutes: 8 },
@@ -516,6 +522,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 2.2, estimated_minutes: 8 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 2.2, estimated_minutes: 8 },
     "Hassan Hussain Host": { distance_km: 2.6, estimated_minutes: 10 },
+    "Saspolo Fried Chicken": { distance_km: 2.6, estimated_minutes: 10 },
     "Pizza King Skardu": { distance_km: 2.1, estimated_minutes: 8 },
     "K-RAMEN SKARDU": { distance_km: 2.1, estimated_minutes: 8 },
     "Biryani Darbar": { distance_km: 2.1, estimated_minutes: 8 },
@@ -531,6 +538,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.4, estimated_minutes: 3 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.4, estimated_minutes: 3 },
     "Hassan Hussain Host": { distance_km: 0.1, estimated_minutes: 1 },
+    "Saspolo Fried Chicken": { distance_km: 0.1, estimated_minutes: 1 },
     "Pizza King Skardu": { distance_km: 0.55, estimated_minutes: 3 },
     "K-RAMEN SKARDU": { distance_km: 0.55, estimated_minutes: 3 },
     "Biryani Darbar": { distance_km: 0.55, estimated_minutes: 3 },
@@ -544,6 +552,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.8, estimated_minutes: 4 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.8, estimated_minutes: 4 },
     "Hassan Hussain Host": { distance_km: 1.2, estimated_minutes: 5 },
+    "Saspolo Fried Chicken": { distance_km: 1.2, estimated_minutes: 5 },
     "Pizza King Skardu": { distance_km: 0.7, estimated_minutes: 3 },
     "K-RAMEN SKARDU": { distance_km: 0.7, estimated_minutes: 3 },
     "Biryani Darbar": { distance_km: 0.7, estimated_minutes: 3 },
@@ -556,6 +565,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.27, estimated_minutes: 1 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.27, estimated_minutes: 1 },
     "Hassan Hussain Host": { distance_km: 0.15, estimated_minutes: 1 },
+    "Saspolo Fried Chicken": { distance_km: 0.15, estimated_minutes: 1 },
     "Pizza King Skardu": { distance_km: 0.4, estimated_minutes: 2 },
     "K-RAMEN SKARDU": { distance_km: 0.4, estimated_minutes: 2 },
     "Biryani Darbar": { distance_km: 0.4, estimated_minutes: 2 },
@@ -567,6 +577,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "MFC Skardu": { distance_km: 0.1, estimated_minutes: 1 },
     "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.1, estimated_minutes: 1 },
     "Hassan Hussain Host": { distance_km: 0.4, estimated_minutes: 2 },
+    "Saspolo Fried Chicken": { distance_km: 0.4, estimated_minutes: 2 },
     "Pizza King Skardu": { distance_km: 0.11, estimated_minutes: 1 },
     "K-RAMEN SKARDU": { distance_km: 0.11, estimated_minutes: 1 },
     "Biryani Darbar": { distance_km: 0.11, estimated_minutes: 1 },
@@ -577,6 +588,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
   },
   "MFC Skardu": {
     "Hassan Hussain Host": { distance_km: 0.4, estimated_minutes: 2 },
+    "Saspolo Fried Chicken": { distance_km: 0.4, estimated_minutes: 2 },
     "Pizza King Skardu": { distance_km: 0.11, estimated_minutes: 1 },
    
     "K-RAMEN SKARDU": { distance_km: 0.11, estimated_minutes: 1 },
@@ -587,6 +599,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
   },
   "Al Jannat Bakers and Sweets Skardu": {
     "Hassan Hussain Host": { distance_km: 0.4, estimated_minutes: 2 },
+    "Saspolo Fried Chicken": { distance_km: 0.4, estimated_minutes: 2 },
     "Pizza King Skardu": { distance_km: 0.11, estimated_minutes: 1 },
    
     "K-RAMEN SKARDU": { distance_km: 0.11, estimated_minutes: 1 },
@@ -600,6 +613,7 @@ export const RESTAURANT_TO_RESTAURANT: Record<string, Record<string, DistanceTim
     "K-RAMEN SKARDU": { distance_km: 0.55, estimated_minutes: 3 },
     "Biryani Darbar": { distance_km: 0.55, estimated_minutes: 3 },
     "Cafe Anime": { distance_km: 0.55, estimated_minutes: 3 },
+    "Saspolo Fried Chicken": { distance_km: 0.1, estimated_minutes: 1 },
     "Yak Grill Skardu": { distance_km: 1.1, estimated_minutes: 3 },
      "Yak and Bull Cafe Hameed Garh": { distance_km: 1.1, estimated_minutes: 3 }
   },
@@ -1282,6 +1296,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       estimated_minutes: 12
     },
     "Eden Rock skardu": {
+      distance_km: 7.4,
+      estimated_minutes: 29
+    },
+    "IFQ Skardu": {
       distance_km: 7.4,
       estimated_minutes: 29
     },
@@ -2389,6 +2407,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       estimated_minutes: 12
     },
     "Eden Rock skardu": {
+      distance_km: 7.4,
+      estimated_minutes: 29
+    },
+    "IFQ Skardu": {
       distance_km: 7.4,
       estimated_minutes: 29
     },
@@ -3502,6 +3524,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 1.4,
       estimated_minutes: 2
     },
+    "IFQ Skardu": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
     "Concordia Motel Baltistan": {
       distance_km: 1.7,
       estimated_minutes: 2
@@ -4607,6 +4633,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
     estimated_minutes: 3
   },
   "Eden Rock skardu": {
+    distance_km: 2.8,
+    estimated_minutes: 3
+  },
+  "IFQ Skardu": {
     distance_km: 2.8,
     estimated_minutes: 3
   },
@@ -5717,6 +5747,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 3.9,
       estimated_minutes: 14
     },
+    "IFQ Skardu": {
+      distance_km: 3.9,
+      estimated_minutes: 14
+    },
     "Concordia Motel Baltistan": {
       distance_km: 5.2,
       estimated_minutes: 18
@@ -6822,6 +6856,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 3.9,
       estimated_minutes: 14
     },
+    "IFQ Skardu": {
+      distance_km: 3.9,
+      estimated_minutes: 14
+    },
     "Concordia Motel Baltistan": {
       distance_km: 5.2,
       estimated_minutes: 18
@@ -7492,6 +7530,7 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
     "Indus lodge skardu": { distance_km: 3.4, estimated_minutes: 12 },
     "Stay inn hotel": { distance_km: 0.5, estimated_minutes: 2 },
     "Eden Rock skardu": { distance_km: 9.2, estimated_minutes: 33 },
+    "IFQ Skardu": { distance_km: 9.2, estimated_minutes: 33 },
     "Concordia Motel Baltistan": { distance_km: 2.1, estimated_minutes: 7 },
     "Harriot Skardu": { distance_km: 4.3, estimated_minutes: 16 },
     "Hotel PeakNest": { distance_km: 7.4, estimated_minutes: 28 },
@@ -8256,6 +8295,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
     estimated_minutes: 3
   },
   "Eden Rock skardu": {
+    distance_km: 2.8,
+    estimated_minutes: 3
+  },
+  "IFQ Skardu": {
     distance_km: 2.8,
     estimated_minutes: 3
   },
@@ -9370,6 +9413,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
     distance_km: 1.7,
     estimated_minutes: 2
   },
+  "IFQ Skardu": {
+    distance_km: 1.7,
+    estimated_minutes: 2
+  },
   "Concordia Motel Baltistan": {
     distance_km: 1.9,
     estimated_minutes: 2
@@ -10471,6 +10518,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       estimated_minutes: 2
     },
     "Eden Rock skardu": {
+      distance_km: 2,
+      estimated_minutes: 2
+    },
+    "IFQ Skardu": {
       distance_km: 2,
       estimated_minutes: 2
     },
@@ -11577,6 +11628,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 2,
       estimated_minutes: 2
     },
+    "IFQ Skardu": {
+      distance_km: 2,
+      estimated_minutes: 2
+    },
     "Concordia Motel Baltistan": {
       distance_km: 2.2,
       estimated_minutes: 3
@@ -12680,6 +12735,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 2,
       estimated_minutes: 2
     },
+    "IFQ Skardu": {
+      distance_km: 2,
+      estimated_minutes: 2
+    },
     "Concordia Motel Baltistan": {
       distance_km: 2.2,
       estimated_minutes: 3
@@ -13780,6 +13839,1118 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       estimated_minutes: 2
     },
     "Eden Rock skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "IFQ Skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Concordia Motel Baltistan": {
+      distance_km: 1.9,
+      estimated_minutes: 2
+    },
+    "Harriot Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 2
+    },
+    "Hotel PeakNest": {
+      distance_km: 2.3,
+      estimated_minutes: 2
+    },
+    "Royal Glaxy Hotel": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "Sarfaranga view rock Guest house skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 2
+    },
+    "Eat and Read Guesthouse skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "North Face explorers": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Holiday resort skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Kallisto Resort": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Sagar hotel skardu": {
+      distance_km: 2.4,
+      estimated_minutes: 2
+    },
+    "Hotel Elite skardu": {
+      distance_km: 2.1,
+      estimated_minutes: 2
+    },
+    "SnowLand Resort": {
+      distance_km: 3.1,
+      estimated_minutes: 4
+    },
+    "Bismillah Guest House": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Hotel Yak sarai": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "The North Palace": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Duqsa Family Guest House": {
+      distance_km: 3.5,
+      estimated_minutes: 4
+    },
+    "Wazir's villa": {
+      distance_km: 3.5,
+      estimated_minutes: 5
+    },
+    "Hotel Rewaaj": {
+      distance_km: 3.3,
+      estimated_minutes: 4
+    },
+    "Comfort Hotel & Huts skardu": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Zam Zam Guest House": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "The Mountain Gypsy Resort": {
+      distance_km: 2.6,
+      estimated_minutes: 3
+    },
+    "Rigo Resort Skardu": {
+      distance_km: 3.5,
+      estimated_minutes: 5
+    },
+    "Arish Luxury Sites": {
+      distance_km: 1.5,
+      estimated_minutes: 3
+    },
+    "InterContinental Hotel": {
+      distance_km: 1.1,
+      estimated_minutes: 2
+    },
+    "Royal fort resort skardu": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Meer Stay and Dine skardu": {
+      distance_km: 1,
+      estimated_minutes: 1
+    },
+    "Dream Land Guest House": {
+      distance_km: 1.6,
+      estimated_minutes: 3
+    },
+    "Hotel GraceLand": {
+      distance_km: 1.1,
+      estimated_minutes: 2
+    },
+    "MOUNTAIN MAJESTY INN SKARDU": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "Fialong Hotel Skardu": {
+      distance_km: 1.7,
+      estimated_minutes: 2
+    },
+    "Alnoor Lodges": {
+      distance_km: 1.7,
+      estimated_minutes: 2
+    },
+    "Jasper House": {
+      distance_km: 1.9,
+      estimated_minutes: 3
+    },
+    "The Himalayan Guest House": {
+      distance_km: 2,
+      estimated_minutes: 2
+    },
+    "Epoch Inn Guest House Skardu": {
+      distance_km: 2.1,
+      estimated_minutes: 3
+    },
+    "Mountaindale Guest House": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Al Jannah Guest House Skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Biafo Resort Skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Skardu Blossom Inn": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "The Diamond Guest House Skardu": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Anarres | A Creative Residency": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Submit Embassy Hotel": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Alpine Abode Skardu": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Relax Inn Skardu": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Gumaan Resort Skardu": {
+      distance_km: 3.4,
+      estimated_minutes: 4
+    },
+    "Yuligo Resort Skardu": {
+      distance_km: 3.6,
+      estimated_minutes: 4
+    },
+    "Urban escape resort": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "Mohsin Lodge Skardu": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "Back To Home Lodging": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
+    "Royal Brangsa Guest House": {
+      distance_km: 1,
+      estimated_minutes: 2
+    },
+    "Wazir Guest House Skardu": {
+      distance_km: 0.7,
+      estimated_minutes: 1
+    },
+    "Golden Ibex Guest House": {
+      distance_km: 0.6,
+      estimated_minutes: 1
+    },
+    "Up Way Guest House": {
+      distance_km: 0.8,
+      estimated_minutes: 2
+    },
+    "Kunlun Peak Inn skardu": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "Markhor Hotel": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "Tibet hotel skardu": {
+      distance_km: 1.8,
+      estimated_minutes: 3
+    },
+    "Alpha Nomads House": {
+      distance_km: 1.9,
+      estimated_minutes: 3
+    },
+    "Dirleh Hotel": {
+      distance_km: 2.5,
+      estimated_minutes: 4
+    },
+    "North Home Skardu": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "Valhalla Guest House": {
+      distance_km: 2,
+      estimated_minutes: 4
+    },
+    "Creek villa skardu": {
+      distance_km: 2.1,
+      estimated_minutes: 4
+    },
+    "Prince Tourist Hut": {
+      distance_km: 2.4,
+      estimated_minutes: 4
+    },
+    "Mountain House": {
+      distance_km: 2.5,
+      estimated_minutes: 4
+    },
+    "Reechan Resort House": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Himalayan Guest House Hassan colony": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Jasmine Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Mountain Face Skardu": {
+      distance_km: 2.4,
+      estimated_minutes: 4
+    },
+    "Four Seasons Bed and Breakfast": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Flora Inn skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Broadpeak Resort skardu": {
+      distance_km: 2.4,
+      estimated_minutes: 4
+    },
+    "Chinar Residency": {
+      distance_km: 2.7,
+      estimated_minutes: 3
+    },
+    "Buddha Rock Guest House Skardu": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Buddha view Resort skardu": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Moonal Residency": {
+      distance_km: 3,
+      estimated_minutes: 4
+    },
+    "Skarchan Resort skardu": {
+      distance_km: 3.1,
+      estimated_minutes: 4
+    },
+    "ZAGO Guest House": {
+      distance_km: 1.9,
+      estimated_minutes: 3
+    },
+    "Skardu Blossom Guest House": {
+      distance_km: 1.9,
+      estimated_minutes: 3
+    },
+    "Harpo Resorts": {
+      distance_km: 1.9,
+      estimated_minutes: 3
+    },
+    "Baltistan Continental Hotel skardu": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Al Abbas Guest House": {
+      distance_km: 1.2,
+      estimated_minutes: 1
+    },
+    "Apricot Spring Resort Skardu": {
+      distance_km: 1.1,
+      estimated_minutes: 1
+    },
+    "Executive Guest House Skardu": {
+      distance_km: 1,
+      estimated_minutes: 2
+    },
+    "Hotel Bloom Hills,Skardu": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Siachen Stay&Tours": {
+      distance_km: 2.7,
+      estimated_minutes: 3
+    },
+    "Mountain Guest House and Desi Restaurant": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "Decent Baltistan guest house": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Baltistan Village Guest House": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Bareen": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "SUMMIT GUEST HOUSE": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Serene Baltistan Hotel": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Alpha Hotel & Restaurant": {
+      distance_km: 1.8,
+      estimated_minutes: 2
+    },
+    "Saani Rooms": {
+      distance_km: 1.7,
+      estimated_minutes: 2
+    },
+    "Ridakh Inn": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "Clifton Spachan Hotel": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
+    "K2 Tourism Guest House": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
+    "Heaven's Adventure.pk": {
+      distance_km: 3.7,
+      estimated_minutes: 5
+    },
+    "Desert one hotel and restaurant skardu": {
+      distance_km: 3.5,
+      estimated_minutes: 4
+    },
+    "Yazgar Residency Skardu": {
+      distance_km: 3.6,
+      estimated_minutes: 4
+    },
+    "The Next Home Skardu": {
+      distance_km: 3.6,
+      estimated_minutes: 4
+    },
+    "Heaven Hotel Skardu": {
+      distance_km: 3.6,
+      estimated_minutes: 4
+    },
+    "Skardu Midway hotel": {
+      distance_km: 4.1,
+      estimated_minutes: 4
+    },
+    "Sarfaranga Residency Skardu": {
+      distance_km: 4.5,
+      estimated_minutes: 5
+    },
+    "Skengoo Inn Hotel": {
+      distance_km: 4.6,
+      estimated_minutes: 5
+    },
+    "Alnoor Starlet Hotel": {
+      distance_km: 4.8,
+      estimated_minutes: 5
+    },
+    "Top Hill Resort": {
+      distance_km: 5.4,
+      estimated_minutes: 6
+    },
+    "Royal Resort Skardu": {
+      distance_km: 5,
+      estimated_minutes: 5
+    },
+    "Signature Skardu Hotel": {
+      distance_km: 5.1,
+      estimated_minutes: 5
+    },
+    "Shama Resort Skardu": {
+      distance_km: 5.1,
+      estimated_minutes: 5
+    },
+    "Pearl of Skardu Resort": {
+      distance_km: 5.1,
+      estimated_minutes: 5
+    },
+    "Crystal Mountain Lodge": {
+      distance_km: 5.3,
+      estimated_minutes: 5
+    },
+    "H A K S RESSORT": {
+      distance_km: 5.9,
+      estimated_minutes: 6
+    },
+    "Shaheen Guest House Skardu": {
+      distance_km: 6.2,
+      estimated_minutes: 6
+    },
+    "Nirvana Resort Skardu": {
+      distance_km: 6.5,
+      estimated_minutes: 7
+    }
+  
+  },
+  "Saspolo Fried Chicken": {
+     "Sundus Skilgrong": { distance_km: 4.4, estimated_minutes: 14 },
+    "Sundus Gond": { distance_km: 5.2, estimated_minutes: 17 },
+    "Newranga": { distance_km: 3.9, estimated_minutes: 12 },
+    "Katpana": { distance_km: 7.3, estimated_minutes: 22 },
+    "Khargrong": { distance_km: 0.7, estimated_minutes: 2 },
+    "Hasnain Nagar": { distance_km: 0.75, estimated_minutes: 4 },
+    "Alamdar Chowk": { distance_km: 0.5, estimated_minutes: 2 },
+    "Hassan Colony": { distance_km: 1.8, estimated_minutes: 7 },
+    "Hassan Colony Pine": { distance_km: 1.8, estimated_minutes: 7 },
+    "Shinkhani Gond": { distance_km: 1.3, estimated_minutes: 6 },
+    "Oldiing Nansoq": { distance_km: 2.5, estimated_minutes: 8 },
+    "RHQ Road Harriot Hotel": { distance_km: 1.6, estimated_minutes: 5 },
+    "Newranga Near Agha Ali House": { distance_km: 2.1, estimated_minutes: 8 },
+    "Newranga ": { distance_km: 4.1, estimated_minutes: 16 },
+    "Kushmarah": { distance_km: 3.3, estimated_minutes: 10 },
+    "Sherthang Girls High School": { distance_km: 2.2, estimated_minutes: 8 },
+    "Marfie Colony": { distance_km: 1.6, estimated_minutes: 6 },
+    "Chumik": { distance_km: 1.7, estimated_minutes: 7 },
+    "Gamba Skardu": { distance_km: 11, estimated_minutes: 23 },
+    "United Line, Hassan Colony": { distance_km: 1.6, estimated_minutes: 6 },
+    "Muhib Road Khargrong": { distance_km: 0.85, estimated_minutes: 3 },
+    "GB Chief Court Skardu Registry Skardu": { distance_km: 4.3, estimated_minutes: 13 },
+    "Shaheen Public School Skardu": { distance_km: 2.6, estimated_minutes: 11 },
+    "Mehdi Colony Skardu": { distance_km: 2.7, estimated_minutes: 11 },
+    "Agha Hadi Chowk": { distance_km: 0.5, estimated_minutes: 2 },
+    "Hussainabad": { distance_km: 6, estimated_minutes: 14 },
+    "University of Baltistan (UOB)": { distance_km: 6, estimated_minutes: 14 },
+    "Thorgu": { distance_km: 10, estimated_minutes: 21 },
+    "Aliabad, Skardu": { distance_km: 0.55, estimated_minutes: 4 },
+    "Himalaya Hotel Hussainabad, Skardu": { distance_km: 6, estimated_minutes: 14 },
+    "Himmel Skardu by Luxux": { distance_km: 38, estimated_minutes: 79 },
+    "Hameed Garh": { distance_km: 1.0, estimated_minutes: 3 },
+    "Shaheed colony": { distance_km: 3.9, estimated_minutes: 14 },
+    "Tufail colony": { distance_km: 3.2, estimated_minutes: 12 },
+    "Jafferi Mohallah": { distance_km: 2.3, estimated_minutes: 9 },
+    "Chogo Matamsara": { distance_km: 1.8, estimated_minutes: 8 },
+    "Nagulispang Road": { distance_km: 1.1, estimated_minutes: 4 },
+    "Eidgah,Sundus ": { distance_km: 2.8, estimated_minutes: 10 },
+    "Sukemaidan ": { distance_km: 1.2, estimated_minutes: 4 },
+    "Hargissa shakthang": { distance_km: 1.9, estimated_minutes: 7 },
+    "Bhutto Bazar Skardu": { distance_km: 1.8, estimated_minutes: 6 },
+    "Devision": { distance_km: 2.2, estimated_minutes: 9 },
+    "Abbas Town": { distance_km: 1.5, estimated_minutes: 6 },
+    "Musa Line": { distance_km: 1.5, estimated_minutes: 6 },
+    "Clifton pull": { distance_km: 1.3, estimated_minutes: 5 },
+    "Sheikh ijaz masjid": { distance_km: 1.9, estimated_minutes: 7 },
+    "Khila Toq Road": { distance_km: 1.2, estimated_minutes: 4 },
+    "Public school area": { distance_km: 2.7, estimated_minutes: 9 },
+    "Xhathang": { distance_km: 2.8, estimated_minutes: 9 },
+    "Brolmo colony sundus": { distance_km: 4.5, estimated_minutes: 16 },
+    "Ghazi Colony sundus": { distance_km: 4.8, estimated_minutes: 17 },
+    "Hyderabad Gangupi Area": { distance_km: 0.75, estimated_minutes: 3 },
+    "LT Col ihsan Ali rd": { distance_km: 0.7, estimated_minutes: 3 },
+    "Astana skardu": { distance_km: 4.3, estimated_minutes: 12 },
+    "Bintul Huda Girls model school": { distance_km: 5, estimated_minutes: 15 },
+    "Brolmo colony astana": { distance_km: 4, estimated_minutes: 13 },
+    "Raees mohalla Haji Gam": { distance_km: 2.5, estimated_minutes: 9 },
+    "Haji Gam": { distance_km: 1.4, estimated_minutes: 5 },
+    "Gulshan e Ali skardu": { distance_km: 1.7, estimated_minutes: 5 },
+    "Jamia masjid road": { distance_km: 0.95, estimated_minutes: 3 },
+    "Gayool skardu": { distance_km: 5.8, estimated_minutes: 15 },
+    "Toqrangah Skardu": { distance_km: 4.2, estimated_minutes: 13 },
+    "Maqponsar skardu": { distance_km: 3.7, estimated_minutes: 12 },
+    "Newranga road": { distance_km: 3.8, estimated_minutes: 11 },
+    "Quaidabad": { distance_km: 2.3, estimated_minutes: 8 },
+    "Kharpocho Road": { distance_km: 1.7, estimated_minutes: 7 },
+    "Patwal": { distance_km: 0.95, estimated_minutes: 3 },
+    "Olding": { distance_km: 2, estimated_minutes: 7 },
+    "Karasmathang": { distance_km: 0.95, estimated_minutes: 3 },
+    "Kachura": { distance_km: 28, estimated_minutes: 53 },
+    "3 talwar chowk": { distance_km: 2.4, estimated_minutes: 6 },
+    "Teen talwar chowk": { distance_km: 2.4, estimated_minutes: 6 },
+    "Sahara Complex": { distance_km: null, estimated_minutes: null },
+    "Ali plaza": { distance_km: 1.4, estimated_minutes: 6 },
+    "Radio Pakistan Chowk": { distance_km: 3, estimated_minutes: 10 },
+    "Manthal": { distance_km: 4.6, estimated_minutes: 13 },
+    "Hoto": { distance_km: 19, estimated_minutes: 30 },
+   "Rus Olive Lodge": {
+      distance_km: 4.5,
+      estimated_minutes: 5
+    },
+    "Hargisa Resort Skardu": {
+      distance_km: 5.5,
+      estimated_minutes: 7
+    },
+    "LOKAL Rooms x Skardu (Katpana Retreat)": {
+      distance_km: 5.4,
+      estimated_minutes: 6
+    },
+    "Green Orchard Skardu": {
+      distance_km: 3.5,
+      estimated_minutes: 4
+    },
+    "Kesar Palace Skardu": {
+      distance_km: 0.95,
+      estimated_minutes: 3
+    },
+    "Pyramid Lodge Skardu": {
+      distance_km: 0.95,
+      estimated_minutes: 3
+    },
+    "Avari Xpress Skardu Hotel": {
+      distance_km: 3.9,
+      estimated_minutes: 4
+    },
+    "Hotel Mashabrum Skardu": {
+      distance_km: 2.8,
+      estimated_minutes: 4
+    },
+    "Skardu Luxus Hotel": {
+      distance_km: 2.8,
+      estimated_minutes: 4
+    },
+    "The Mountain Cottage Skardu": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Summit Hotel Skardu": {
+      distance_km: 3.1,
+      estimated_minutes: 4
+    },
+    "Skardu Saraye Hotel & Resort": {
+      distance_km: 3.9,
+      estimated_minutes: 6
+    },
+    "Baltistan Tourist Cottage - Skardu": {
+      distance_km: 3.3,
+      estimated_minutes: 4
+    },
+    "Glamp Pakistan": {
+      distance_km: 6.8,
+      estimated_minutes: 9
+    },
+    "Montagna Pods": {
+      distance_km: 6.9,
+      estimated_minutes: 10
+    },
+    "Hotel Luxy Skardu": {
+      distance_km: 4.2,
+      estimated_minutes: 5
+    },
+    "Baltistan Fort, Skardu Resort Hotel": {
+      distance_km: 8.8,
+      estimated_minutes: 12
+    },
+    "Hotel Skardu1": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Baltistan Resort": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Skardu Royal Hotel & Restaurant": {
+      distance_km: 1.8,
+      estimated_minutes: 2
+    },
+    "Sharif Cottages and Hotel Skardu": {
+      distance_km: 5.3,
+      estimated_minutes: 5
+    },
+    "Base Camp Katpana": {
+      distance_km: 7.9,
+      estimated_minutes: 12
+    },
+    "Hotel Dewan-e-Khas": {
+      distance_km: 2,
+      estimated_minutes: 3
+    },
+    "Legend Hotel Skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Northlanders Guest House Skardu": {
+      distance_km: 1.7,
+      estimated_minutes: 2
+    },
+    "Hotel Travellodge Skardu": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
+    "Qayam Skardu": {
+      distance_km: 6.1,
+      estimated_minutes: 6
+    },
+    "Rafsal A Countryside Cottage": {
+      distance_km: 4.8,
+      estimated_minutes: 14
+    },
+    "Kentish Lodge Skardu": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Skardu Villas": {
+      distance_km: 6.5,
+      estimated_minutes: 6
+    },
+    "The Cherry Courtyard": {
+      distance_km: 6.5,
+      estimated_minutes: 18
+    },
+    "Ringchan Guest House & Restaurant": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Skardu Lodge": {
+      distance_km: 0.8,
+      estimated_minutes: 1
+    },
+    "Karakoram Nest": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "Dynasty Skardu": {
+      distance_km: 6.9,
+      estimated_minutes: 17
+    },
+    "Sukoon Resorts Skardu": {
+      distance_km: 6.9,
+      estimated_minutes: 17
+    },
+    "Sehrish Guest House Skardu": {
+      distance_km: 0.9,
+      estimated_minutes: 2
+    },
+    "PTDC Motel Skardu": {
+      distance_km: 1.4,
+      estimated_minutes: 2
+    },
+    "Hotel Reego Skardu": {
+      distance_km: 0.2,
+      estimated_minutes: 1
+    },
+    "Lavender Cottage & Guest House": {
+      distance_km: 0.9,
+      estimated_minutes: 2
+    },
+    "Rock View Skardu": {
+      distance_km: 0.8,
+      estimated_minutes: 2
+    },
+    "Dream Guest House Haji Gam Chowk": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "Indus Lodges Skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Pacific Guest House Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Skardu View Point Hotel and Huts": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Khar Hotel Skardu": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "HIKK Inn Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Taaj Residence Skardu": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Homeland Guest House Skardu": {
+      distance_km: 0.6,
+      estimated_minutes: 1
+    },
+    "Sultan Guest House Skardu": {
+      distance_km: 1.7,
+      estimated_minutes: 3
+    },
+    "The Hill Town Resort": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "AlJannah Guest House Skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 2
+    },
+    "Deosai Gateway Inn Skardu": {
+      distance_km: 2.2,
+      estimated_minutes: 3
+    },
+    "Skardu Arcadian Resort": {
+      distance_km: 9.4,
+      estimated_minutes: 11
+    },
+    "Areena Hotel Skardu": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "Skardu Farmhouse for stay": {
+      distance_km: 2.8,
+      estimated_minutes: 3
+    },
+    "Adventure Sarai Hotel Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Maple Resort": {
+      distance_km: 4.4,
+      estimated_minutes: 15
+    },
+    "Maple Hotel Skardu": {
+      distance_km: 4.4,
+      estimated_minutes: 15
+    },
+    "Candela Resorts": {
+      distance_km: 3.2,
+      estimated_minutes: 3
+    },
+    "Hispar Hotel Skardu": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "K2 Paradise Guest House": {
+      distance_km: 2.1,
+      estimated_minutes: 2
+    },
+    "Holiday Mountain Resort & Camping Site": {
+      distance_km: 3.7,
+      estimated_minutes: 5
+    },
+    "Mountain Lodge Skardu": {
+      distance_km: 3.8,
+      estimated_minutes: 5
+    },
+    "Mulberry Continental Hotel Skardu": {
+      distance_km: 11.6,
+      estimated_minutes: 10
+    },
+    "PC Legacy Skardu": {
+      distance_km: 12,
+      estimated_minutes: 24
+    },
+    "GB Lodges": {
+      distance_km: 12.5,
+      estimated_minutes: 11
+    },
+    "Bilafond Cottage": {
+      distance_km: 7.2,
+      estimated_minutes: 9
+    },
+    "North Hills Skardu": {
+      distance_km: 1.2,
+      estimated_minutes: 2
+    },
+    "Pinnacle Executive Lodges": {
+      distance_km: 13.1,
+      estimated_minutes: 11
+    },
+    "Safena Hotel Skardu": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "The Lavish Hotel": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Decent Lodge Hotel Skardu": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Indus View Hotel Skardu": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "GB Guest House, Hoto": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "North Fields Resort, Hoto": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Hotel Blangsa Indus View": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Indus Cabana Lodge, Hoto": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Nestopia Hotel Skardu, Hoto": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Eat and Read Hotel and Restaurant": {
+      distance_km: 16,
+      estimated_minutes: 28
+    },
+    "Jabal e Rawah Skardu": {
+      distance_km: 6.8,
+      estimated_minutes: 16
+    },
+    "Byarsa Hotel Skardu": {
+      distance_km: 26,
+      estimated_minutes: 38
+    },
+    "Dream Nest Resort Hotels Skardu": {
+      distance_km: 34.3,
+      estimated_minutes: 35
+    },
+    "Stream view guest house skardu": {
+      distance_km: 1.8,
+      estimated_minutes: 3
+    },
+    "Shangrila Resort Skardu": {
+      distance_km: 26.6,
+      estimated_minutes: 24
+    },
+    "Kachura Inn Skardu": {
+      distance_km: 31.5,
+      estimated_minutes: 29
+    },
+    "Tibet Hotel Kachura Skardu": {
+      distance_km: 29.9,
+      estimated_minutes: 25
+    },
+    "Hotel Mountain Lagoon Skardu": {
+      distance_km: 27,
+      estimated_minutes: 26
+    },
+    "Skardu River Resort": {
+      distance_km: 27.2,
+      estimated_minutes: 26
+    },
+    "Morning Resort": {
+      distance_km: 30.4,
+      estimated_minutes: 25
+    },
+    "Hotel Desert Bloom Skardu": {
+      distance_km: 4.6,
+      estimated_minutes: 5
+    },
+    "Byala Skardu": {
+      distance_km: 4.6,
+      estimated_minutes: 5
+    },
+    "TheQue Skardu": {
+      distance_km: 30.9,
+      estimated_minutes: 26
+    },
+    "Singay Homestay Skardu": {
+      distance_km: 1.7,
+      estimated_minutes: 3
+    },
+    "Baltistan Crown Resort": {
+      distance_km: 6.7,
+      estimated_minutes: 7
+    },
+    "Fatah inn Guest House": {
+      distance_km: 6.9,
+      estimated_minutes: 8
+    },
+    "Kunhar": {
+      distance_km: 6.5,
+      estimated_minutes: 6
+    },
+    "Maltoro guest house": {
+      distance_km: 6.6,
+      estimated_minutes: 6
+    },
+    "Apex Hotels and Resorts Skardu": {
+      distance_km: 6.7,
+      estimated_minutes: 17
+    },
+    "Hotel virsa": {
+      distance_km: 6.7,
+      estimated_minutes: 6
+    },
+    "Elli's Luxus Hotel": {
+      distance_km: 7.4,
+      estimated_minutes: 7
+    },
+    "Skardu Gateway Hotel & Restaurant": {
+      distance_km: 7.4,
+      estimated_minutes: 7
+    },
+    "Polo Land Hotel by Skyline": {
+      distance_km: 7.5,
+      estimated_minutes: 7
+    },
+    "Baltistan White House Hotel & Restaurant": {
+      distance_km: 7.8,
+      estimated_minutes: 7
+    },
+    "The Pioneer Hotel": {
+      distance_km: 7.9,
+      estimated_minutes: 18
+    },
+    "Ramovi Guest House": {
+      distance_km: 8,
+      estimated_minutes: 7
+    },
+    "Friends & Family Guest House": {
+      distance_km: 8.4,
+      estimated_minutes: 7
+    },
+    "SKY LAKE GUEST HOUSE": {
+      distance_km: 8.6,
+      estimated_minutes: 8
+    },
+    "Skardu bliss hotel": {
+      distance_km: 9.9,
+      estimated_minutes: 9
+    },
+    "Comfort inn hotel": {
+      distance_km: 9.9,
+      estimated_minutes: 9
+    },
+    "Grand Hotel Skardu": {
+      distance_km: 10.2,
+      estimated_minutes: 9
+    },
+    "Baltistan inn hotel": {
+      distance_km: 10.4,
+      estimated_minutes: 9
+    },
+    "Grand view hotel": {
+      distance_km: 10.4,
+      estimated_minutes: 9
+    },
+    "Hotel walnut": {
+      distance_km: 11.4,
+      estimated_minutes: 10
+    },
+    "ABC hotel": {
+      distance_km: 11.5,
+      estimated_minutes: 10
+    },
+    "Lashari Resort Skardu": {
+      distance_km: 12,
+      estimated_minutes: 23
+    },
+    "Melody Hills Skardu": {
+      distance_km: 12,
+      estimated_minutes: 10
+    },
+    "NJM House Near Skardu Airport": {
+      distance_km: 12,
+      estimated_minutes: 10
+    },
+    "Le Yurt Skardu": {
+      distance_km: 12.2,
+      estimated_minutes: 10
+    },
+    "FearLess lodge": {
+      distance_km: 13.4,
+      estimated_minutes: 13
+    },
+    "Wamiq Skardu Resort": {
+      distance_km: 16.1,
+      estimated_minutes: 15
+    },
+    "Hosho Guest House": {
+      distance_km: 14.8,
+      estimated_minutes: 12
+    },
+    "Orgventure Resorts Skardu": {
+      distance_km: 16.1,
+      estimated_minutes: 13
+    },
+    "Green orchard skardu": {
+      distance_km: 3.5,
+      estimated_minutes: 4
+    },
+    "Mount View hotel skardu": {
+      distance_km: 3.3,
+      estimated_minutes: 4
+    },
+    "Laal Haveli": {
+      distance_km: 3.2,
+      estimated_minutes: 4
+    },
+    "Skardu view Guest house": {
+      distance_km: 3,
+      estimated_minutes: 4
+    },
+    "Baltistan Mountain Chalet Hotel": {
+      distance_km: 3,
+      estimated_minutes: 4
+    },
+    "Hotel Five star & restaurant skardu": {
+      distance_km: 2.9,
+      estimated_minutes: 4
+    },
+    "Tufail palace hotel & restaurant": {
+      distance_km: 2.9,
+      estimated_minutes: 4
+    },
+    "Indus motel": {
+      distance_km: 2.7,
+      estimated_minutes: 3
+    },
+    "Paradise hotel": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "Hotel Red sun": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "Haks hotel": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Hotel inn skardu": {
+      distance_km: 2.4,
+      estimated_minutes: 3
+    },
+    "Skardu embassy hotel": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Hotel Delight Skardu": {
+      distance_km: 2.3,
+      estimated_minutes: 3
+    },
+    "Ayan Hotel": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Hotel Highlander inn": {
+      distance_km: 1.3,
+      estimated_minutes: 2
+    },
+    "The North face inn hotel skardu": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "The yak Hotel skardu": {
+      distance_km: 1.5,
+      estimated_minutes: 2
+    },
+    "Indus lodge skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Stay inn hotel": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "Eden Rock skardu": {
+      distance_km: 1.6,
+      estimated_minutes: 2
+    },
+    "IFQ Skardu": {
       distance_km: 1.6,
       estimated_minutes: 2
     },
@@ -14894,6 +16065,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 2.5,
       estimated_minutes: 3
     },
+    "IFQ Skardu": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
     "Concordia Motel Baltistan": {
       distance_km: 2.7,
       estimated_minutes: 3
@@ -16001,6 +17176,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       estimated_minutes: 3
     },
     "Eden Rock skardu": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
+    "IFQ Skardu": {
       distance_km: 2.5,
       estimated_minutes: 3
     },
@@ -17114,6 +18293,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 2.5,
       estimated_minutes: 3
     },
+    "IFQ Skardu": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
     "Concordia Motel Baltistan": {
       distance_km: 2.7,
       estimated_minutes: 3
@@ -18224,6 +19407,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 2.5,
       estimated_minutes: 3
     },
+    "IFQ Skardu": {
+      distance_km: 2.5,
+      estimated_minutes: 3
+    },
     "Concordia Motel Baltistan": {
       distance_km: 2.7,
       estimated_minutes: 3
@@ -19326,6 +20513,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 0.5,
       estimated_minutes: 1
     },
+    "IFQ Skardu": {
+      distance_km: 0.5,
+      estimated_minutes: 1
+    },
     "Concordia Motel Baltistan": {
       distance_km: 0.8,
       estimated_minutes: 1
@@ -20356,6 +21547,10 @@ export const RESTAURANT_TO_AREA: Record<string, Record<string, DistanceTimeEntry
       distance_km: 4.1,
       estimated_minutes: 5
     },
+    "IFQ Skardu": {
+      distance_km: 4.1,
+      estimated_minutes: 5
+    },
     "Concordia Motel Baltistan": {
       distance_km: 4.3,
       estimated_minutes: 5
@@ -20827,6 +22022,7 @@ export const OFFICE_TO_RESTAURANT: Record<string, DistanceTimeEntry> = {
   "MFC Skardu": { distance_km: 0.28, estimated_minutes: 1 },
   "Al Jannat Bakers and Sweets Skardu": { distance_km: 0.28, estimated_minutes: 1 },
   "Hassan Hussain Host": { distance_km: 0.55, estimated_minutes: 3 },
+  "Saspolo Fried Chicken": { distance_km: 0.55, estimated_minutes: 3 },
   "Pizza King Skardu": { distance_km: 0.25, estimated_minutes: 1 },
   "Biryani Darbar": { distance_km: 0.25, estimated_minutes: 1 },
   "K-RAMEN SKARDU": { distance_km: 0.25, estimated_minutes: 1 },
@@ -21072,6 +22268,7 @@ export const AREA_TO_OFFICE: Record<string, DestinationToOfficeEntry> = {
   "Indus lodge skardu": { destinationType: "Hotel", distance_km: 6.3, estimated_minutes: 23 },
   "Stay inn hotel": { destinationType: "Hotel", distance_km: 1.5, estimated_minutes: 7 },
   "Eden Rock skardu": { destinationType: "Hotel", distance_km: 2.9, estimated_minutes: 12 },
+  "IFQ Skardu": { destinationType: "Hotel", distance_km: 2.9, estimated_minutes: 12 },
   "Concordia Motel Baltistan": { destinationType: "Hotel", distance_km: 5.4, estimated_minutes: 18 },
   "Harriot Skardu": { destinationType: "Hotel", distance_km: 3.6, estimated_minutes: 14 },
   "Hotel PeakNest": { destinationType: "Hotel", distance_km: 8.4, estimated_minutes: 32 },
